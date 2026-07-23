@@ -1,0 +1,28 @@
+# Keil build outputs
+*.o
+*.axf
+*.crf
+*.d
+*.map
+*.lst
+*.htm
+*.lnp
+*.sct
+*.dep
+*.build_log.htm
+build_log.txt
+
+# Keil user-specific
+*.uvguix.*
+*.uvoptx
+
+# Debug
+*.pdb
+*.log
+JLinkLog.txt
+
+# Temp archives
+*.zip
+
+# Nested git repos
+TEMP&WIFI/.git/
